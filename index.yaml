@@ -15611,7 +15611,7 @@ entries:
     version: 2.3.16
   - apiVersion: v2
     appVersion: 2.3.15
-    created: "2026-12-04T11:56:51.308154867Z"
+    created: "2026-12-16T06:02:24.552263232Z"
     dependencies:
     - condition: otel-agent.enabled
       name: otel-agent
@@ -15646,7 +15646,7 @@ entries:
       repository: ""
       version: '*.*.*'
     description: Prod release v2.3.15
-    digest: ee7a1ac0ffd84e595986766111fc1232981ed745ac3a5d4b9ae632a676cf5e86
+    digest: f25305fb3a8803ce619275024d40c5f1d1fb617cb3ea20d5d1da4ffa8b796908
     kubeVersion: '>=1.16.0-0'
     name: kubesensor
     type: application
@@ -16910,4 +16910,4 @@ entries:
     urls:
     - https://github.com/kubesense-ai/kubesense.github.io/releases/download/synthetics-agent-v1.0.0/synthetics-agent-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-16T06:02:06.58441228Z"
+generated: "2026-12-16T06:02:24.509193371Z"
