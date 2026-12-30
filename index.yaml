@@ -2714,7 +2714,7 @@ entries:
     version: 2.3.48
   - apiVersion: v2
     appVersion: 2.3.47
-    created: "2026-12-23T09:59:04.772718283Z"
+    created: "2026-12-30T06:41:58.184502193Z"
     dependencies:
     - condition: grafana.enabled
       name: grafana
@@ -2761,7 +2761,7 @@ entries:
       repository: ""
       version: '*.*.*'
     description: Prod release v2.3.47
-    digest: bc19adff7c65ab76d3523b9bdfca2416dae24e6b3ad89c9f3ac7dc9d9f474667
+    digest: 4a15e6a462dc62677f36002b70a2860a31384bd7f2b626881d22958dfa826a2d
     name: kubesense
     type: application
     urls:
@@ -17275,4 +17275,4 @@ entries:
     urls:
     - https://github.com/kubesense-ai/kubesense.github.io/releases/download/synthetics-agent-v1.0.0/synthetics-agent-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-23T09:59:26.140690643Z"
+generated: "2026-12-30T06:41:58.129320037Z"
